@@ -1,1 +1,9 @@
-yamllint: no issues found
+.github/workflows/release-major-workflow.yaml
+  10:80     warning  too few spaces before comment: expected 2  (comments)
+
+.github/workflows/release-minor-workflow.yaml
+  10:80     warning  too few spaces before comment: expected 2  (comments)
+
+.github/workflows/release-patch-workflow.yaml
+  10:80     warning  too few spaces before comment: expected 2  (comments)
+
