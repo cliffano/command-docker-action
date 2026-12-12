@@ -4,7 +4,7 @@
 ################################################################
 
 # Actobat info
-ACTOBAT_VERSION = 1.5.0
+ACTOBAT_VERSION = 1.7.0
 
 UPDATE_GH_ID = cliffano
 UPDATE_MAKEFILE = actobat
